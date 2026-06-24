@@ -1,7 +1,7 @@
 ## This is Song Hanseo
 
-- Undergraduate Student in Hongik University, Seoul, Korea
-- Currently Living in Tokyo, Japan
+- Undergraduate student in Hongik University, Seoul, Korea
+- Currently living in Tokyo, Japan
 
 ### Competitive Programming
 
